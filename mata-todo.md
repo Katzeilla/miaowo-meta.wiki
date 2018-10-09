@@ -2,7 +2,8 @@ fix toolbar
 
 smartnginx for miaowo config update
 
-smartnginx / mongodb-docker / nodebb-docker catch all rule
+rebuild controller
+https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46
 
 CI?
 
